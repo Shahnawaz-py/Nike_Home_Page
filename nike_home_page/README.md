@@ -1,16 +1,108 @@
-# React + Vite
+# Nike Home Page 👟
+A simple and responsive Nike-inspired home page built using **React.js** and **CSS**.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project was created to practice React component structure, CSS styling, responsive design, and building a clean modern landing page.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Responsive navigation bar
+* Nike-inspired hero section
+* Fixed navbar
+* Navigation links
+* Login button
+* Responsive design for different screen sizes
+* Clean and minimal UI
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript
+* HTML5
+* CSS3
+* Vite
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+nike_home_page/
+│
+├── public/
+│   └── images/
+│       ├── amazon.png
+│       ├── brand_logo.png
+│       ├── flipkart.png
+│       └── shoe_image.png
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Home.jsx
+│   │   └── Navbar.jsx
+│   │
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+└── README.md
+```
+
+## 💻 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Shahnawaz-py/Nike_Home_Page/
+```
+
+### 2. Go to the project folder
+
+```bash
+cd nike_home_page
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 🎯 What I Practiced
+
+* Creating React components
+* Separating JSX and CSS
+* Using React with Vite
+* CSS Flexbox
+* Fixed navigation bars
+* Working with images from the public folder
+* Basic project structure and component organization
+
+## 🔮 Future Improvements
+
+* Add product/menu section
+* Add location section
+* Add About and Contact sections
+* Add real product functionality
+* Add shopping cart
+* Add product search and filtering
+* Connect to a backend
+
+## ⚠️ Disclaimer
+
+This is a personal learning project inspired by Nike's website design and is not affiliated with or endorsed by Nike.
+
+## 👨‍💻 Author
+
+**Shahnawaz**
+
+Built as a React.js learning project.
